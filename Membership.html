@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHRISEC NEXUS - Join Us</title>
+<style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #f0f2f5; margin: 0; padding: 20px; display: flex; justify-content: center; }
+  .container { background: white; width: 100%; max-width: 550px; border-radius: 16px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+  .header { background: #0a2a5e; color: white; padding: 30px 25px; text-align: center; }
+  .header h1 { margin: 0; font-size: 28px; letter-spacing: 1px; }
+  .header p { margin: 8px 0 0; opacity: 0.85; font-size: 14px; }
+  .form-body { padding: 25px; }
+  .form-body h2 { margin-top: 0; color: #0a2a5e; font-size: 20px; }
+  .form-body p.sub { color: #666; font-size: 14px; margin-bottom: 20px; }
+  label { display: block; font-weight: 600; margin-bottom: 6px; color: #333; font-size: 14px; }
+  input, select, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 16px; font-size: 15px; outline: none; }
+  input:focus, select:focus, textarea:focus { border-color: #0a2a5e; }
+  .row { display: flex; gap: 12px; }
+  .row > div { flex: 1; }
+  .gender-box { display: flex; gap: 15px; margin-bottom: 16px; background: #f8f9fa; padding: 12px; border-radius: 8px; }
+  .gender-box label { font-weight: 400; margin: 0; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+  .gender-box input { width: auto; margin: 0; }
+  button { width: 100%; background: #f5a623; color: #0a2a5e; border: none; padding: 15px; font-size: 17px; font-weight: 700; border-radius: 10px; cursor: pointer; }
+  button:hover { background: #e69512; }
+  .footer { text-align: center; font-size: 12px; color: #888; padding: 0 25px 20px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h1>CHRISEC NEXUS</h1>
+    <p>Old Students Association • Membership Registration</p>
+  </div>
+
+  <div class="form-body">
+    <h2>Join the Association</h2>
+    <p class="sub">Please fill all fields correctly to become a member.</p>
+
+    <!-- CHANGE YOUR_EMAIL_HERE to your real email -->
+    <form action="https://formsubmit.co/chrisecnexus@gmail.com" method="POST">
+      
+      <div class="row">
+        <div>
+          <label for="surname">1. Surname *</label>
+          <input type="text" id="surname" name="Surname" placeholder="e.g. Sarpong" required>
+        </div>
+        <div>
+          <label for="firstname">2. First Name *</label>
+          <input type="text" id="firstname" name="First Name" placeholder="e.g. Felix" required>
+        </div>
+      </div>
+
+      <label for="contact">3. Contact Number *</label>
+      <input type="tel" id="contact" name="Contact Number" placeholder="e.g. 055 123 4567" pattern="[0-9+ ]{10,15}" required>
+
+      <label for="year">4. Year of Completion *</label>
+      <select id="year" name="Year of Completion" required>
+        <option value="">-- Select Year --</option>
+        <option>2026</option><option>2025</option><option>2024</option>
+        <option>2023</option><option>2022</option><option>2021</option>
+        <option>2020</option><option>2019</option><option>2018</option>
+        <option>2017</option><option>2016</option><option>2015</option>
+        <option>2014</option><option>2013</option><option>2012</option>
+        <option>2011</option><option>2010</option><option>Before 2010</option>
+      </select>
+
+      <label>5. Gender *</label>
+      <div class="gender-box">
+        <label><input type="radio" name="Gender" value="Male" required> Male</label>
+        <label><input type="radio" name="Gender" value="Female"> Female</label>
+      </div>
+
+      <label for="dob">6. Date of Birth *</label>
+      <input type="date" id="dob" name="Date of Birth" required>
+
+      <label for="address">7. Address *</label>
+      <textarea id="address" name="Address" rows="3" placeholder="House No, Street, Town / City" required></textarea>
+
+      <label for="email">8. Email *</label>
+      <input type="email" id="email" name="Email" placeholder="e.g. yourname@gmail.com" required>
+
+      <!-- Settings for FormSubmit -->
+      <input type="hidden" name="_subject" value="New CHRISEC NEXUS Member Registration!">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
+      <button type="submit">Submit Registration →</button>
+    </form>
+  </div>
+  <div class="footer">© CHRISEC NEXUS • Old Students Association</div>
+</div>
+
+</body>
+</html>

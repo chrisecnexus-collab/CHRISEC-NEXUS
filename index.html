@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHRISEC NEXUS - Home</title>
+<style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #f0f2f5; margin: 0; padding: 20px; display: flex; justify-content: center; }
+  .container { background: white; width: 100%; max-width: 550px; border-radius: 16px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); text-align: center; }
+  .header { background: #0a2a5e; color: white; padding: 35px 25px 25px; }
+  .logo { width: 110px; height: 110px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; overflow: hidden; border: 4px solid #f5a623; }
+  .logo img { width: 100%; height: 100%; object-fit: cover; }
+  .logo span { color: #0a2a5e; font-weight: 800; font-size: 18px; line-height: 1.1; }
+  .header h1 { margin: 0; font-size: 30px; letter-spacing: 1px; }
+  .header p { margin: 8px 0 0; opacity: 0.85; font-size: 14px; }
+  .body { padding: 30px 25px; }
+  .body h2 { color: #0a2a5e; margin-top: 0; }
+  .body p { color: #555; font-size: 15px; line-height: 1.6; }
+  .btn { display: block; width: 100%; padding: 16px; font-size: 17px; font-weight: 700; border-radius: 10px; text-decoration: none; margin-bottom: 14px; cursor: pointer; border: none; }
+  .btn-member { background: #f5a623; color: #0a2a5e; }
+  .btn-exec { background: #0a2a5e; color: white; }
+  .btn-exec span { display: block; font-size: 12px; font-weight: 400; opacity: 0.8; margin-top: 4px; }
+  .footer { font-size: 12px; color: #888; padding: 0 25px 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <!-- LOGO: Replace logo.png with your real logo file name -->
+    <div class="logo">
+      <img src="logo.png" alt="CHRISEC NEXUS Logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<span>CHRISEC<br>NEXUS</span>'">
+    </div>
+    <h1>CHRISEC NEXUS</h1>
+    <p>Old Students Association</p>
+  </div>
+  <div class="body">
+    <h2>Welcome to CHRISEC NEXUS</h2>
+    <p>Join our growing family of old students. Choose what you want to do below:</p>
+
+    <!-- BUTTON 1: Membership - No PIN -->
+    <a href="membership.html" class="btn btn-member">Join as Member →<br><span style="font-size:13px;font-weight:400;">Membership Registration Form</span></a>
+
+    <!-- BUTTON 2: Executive - Needs PIN -->
+    <button onclick="checkPin()" class="btn btn-exec">Apply for Executive Position 🔒<span>Access PIN Required - For Aspirants Only</span></button>
+
+    <p style="font-size:13px;">For executive application, contact the Electoral Committee for your Access PIN.</p>
+  </div>
+  <div class="footer">© CHRISEC NEXUS • Old Students Association</div>
+</div>
+
+<script>
+function checkPin() {
+  // CHANGE THE PIN HERE - This is your current PIN
+  var correctPin = "NEXUS2026";
+  var entered = prompt("Enter Executive Access PIN:");
+  if (entered === correctPin) {
+    window.location.href = "executive.html";
+  } else if (entered === null) {
+    // User pressed Cancel, do nothing
+  } else {
+    alert("Wrong PIN. Please contact the Electoral Committee for the correct PIN.");
+  }
+}
+</script>
+</body>
+</html>

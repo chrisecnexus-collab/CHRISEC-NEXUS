@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHRISEC NEXUS - Executive Application</title>
+<style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #f0f2f5; margin: 0; padding: 20px; display: flex; justify-content: center; }
+  .container { background: white; width: 100%; max-width: 550px; border-radius: 16px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+  .header { background: #0a2a5e; color: white; padding: 30px 25px; text-align: center; }
+  .header h1 { margin: 0; font-size: 26px; }
+  .header p { margin: 8px 0 0; opacity: 0.85; font-size: 14px; }
+  .form-body { padding: 25px; }
+  label { display: block; font-weight: 600; margin-bottom: 6px; color: #333; font-size: 14px; }
+  input, select, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 16px; font-size: 15px; outline: none; }
+  input:focus, select:focus, textarea:focus { border-color: #0a2a5e; }
+  button { width: 100%; background: #0a2a5e; color: white; border: none; padding: 15px; font-size: 17px; font-weight: 700; border-radius: 10px; cursor: pointer; }
+  button:hover { background: #122f5e; }
+  .back { display: block; text-align: center; margin-top: 15px; color: #0a2a5e; font-size: 14px; text-decoration: none; }
+  .footer { text-align: center; font-size: 12px; color: #888; padding: 0 25px 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>CHRISEC NEXUS</h1>
+    <p>Executive Position Application</p>
+  </div>
+  <div class="form-body">
+    <h2 style="color:#0a2a5e; margin-top:0;">Apply for Leadership</h2>
+    <p style="color:#666; font-size:14px;">Fill this form carefully. Only serious and committed members should apply.</p>
+
+    <form action="https://formsubmit.co/chrisecnexus@gmail.com" method="POST">
+      
+      <label>1. Your Full Name *</label>
+      <input type="text" name="Full Name" placeholder="e.g. Felix Sarpong" required>
+
+      <label>2. Date of Completion *</label>
+      <select name="Date of Completion" required>
+        <option value="">-- Select Year --</option>
+        <option>2026</option><option>2025</option><option>2024</option>
+        <option>2023</option><option>2022</option><option>2021</option>
+        <option>2020</option><option>2019</option><option>2018</option>
+        <option>2017</option><option>2016</option><option>2015</option>
+        <option>2014</option><option>2013</option><option>2012</option>
+        <option>2011</option><option>2010</option><option>Before 2010</option>
+      </select>
+
+      <label>3. Date of Birth *</label>
+      <input type="date" name="Date of Birth" required>
+
+      <label>4. Contact *</label>
+      <input type="tel" name="Contact" placeholder="e.g. 055 123 4567" pattern="[0-9+ ]{10,15}" required>
+
+      <label>5. Address *</label>
+      <textarea name="Address" rows="3" placeholder="House No, Street, Town / City" required></textarea>
+
+      <label>6. Email *</label>
+      <input type="email" name="Email" placeholder="e.g. yourname@gmail.com" required>
+
+      <label>7. Position Aspiring For *</label>
+      <select name="Position Aspiring For" required>
+        <option value="">-- Select Position --</option>
+        <option>President</option>
+        <option>Vice President</option>
+        <option>General Secretary</option>
+        <option>Financial Secretary / Treasurer</option>
+        <option>Organizer</option>
+        <option>Public Relations Officer (PRO)</option>
+      </select>
+
+      <label>8. What should we expect from you as an executive? *</label>
+      <textarea name="What should we expect from you" rows="5" placeholder="Tell us your plans, vision, and what you will do if you are elected for this position..." required></textarea>
+
+      <input type="hidden" name="_subject" value="New CHRISEC NEXUS Executive Application!">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
+      <button type="submit">Submit Application →</button>
+    </form>
+    <a href="index.html" class="back">← Back to Home</a>
+  </div>
+  <div class="footer">© CHRISEC NEXUS • Old Students Association</div>
+</div>
+</body>
+</html>
